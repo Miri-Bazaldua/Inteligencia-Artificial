@@ -1,0 +1,10 @@
+gradio==5.49.1
+transformers
+accelerate
+sentencepiece
+sacremoses
+scipy
+opencv-python-headless
+torch
+pillow
+numpy
